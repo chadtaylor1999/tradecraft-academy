@@ -1,0 +1,27 @@
+{
+  "name": "tradecraft-academy",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Day Trading Cheat Sheet, Academy, and Live/Replay Paper Trading Studio (ICT, Joovier HA+100EMA, A.C.T.)",
+  "scripts": {
+    "dev": "vite --port 5173",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 5173",
+    "start": "node server/prodServer.mjs",
+    "test": "node --test tests/engine.test.mjs"
+  },
+  "dependencies": {
+    "lightweight-charts": "^5.4.0",
+    "lucide-react": "^0.545.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "typescript": "^5.8.3",
+    "vite": "^8.4.4"
+  }
+}
